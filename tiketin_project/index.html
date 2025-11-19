@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Bus - Traveloka Style</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Tiket Bus Online</h1>
+</header>
+
+<div class="search-box">
+
+  <form action="pilih_bus.php" method="GET">
+
+    <label>Asal</label>
+    <select name="asal" required class="form-input">
+      <option value="">-- Pilih Asal --</option>
+      <option value="Jakarta">Jakarta</option>
+      <option value="Bandung">Bandung</option>
+      <option value="Surabaya">Surabaya</option>
+      <option value="Yogyakarta">Yogyakarta</option>
+      <option value="Medan">Medan</option>
+    </select>
+
+    <label>Tujuan</label>
+    <select name="tujuan" required class="form-input">
+      <option value="">-- Pilih Tujuan --</option>
+      <option value="Jakarta">Jakarta</option>
+      <option value="Bandung">Bandung</option>
+      <option value="Surabaya">Surabaya</option>
+      <option value="Yogyakarta">Yogyakarta</option>
+      <option value="Medan">Medan</option>
+    </select>
+
+    <label>Tanggal Berangkat</label>
+    <input type="date" name="tanggal" required>
+
+    <button type="submit" class="btn-primary">Cari Bus</button>
+
+  </form>
+
+</div>
+
+</body>
+</html>

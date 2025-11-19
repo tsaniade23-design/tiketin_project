@@ -1,0 +1,119 @@
+/* style.css */
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(180deg,#f6f8ff 0%, #f5f6fa 100%);
+  margin: 0;
+  color: #1b1f23;
+}
+
+.header {
+  background: #0066ff;
+  padding: 22px 10px;
+  color: white;
+  text-align: center;
+  font-size: 22px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.search-box {
+  background: white;
+  width: 90%;
+  max-width: 920px;
+  margin: 28px auto;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+input[type="text"], input[type="date"], select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #e0e6f0;
+  background: #fbfdff;
+  font-size: 15px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.btn-primary:hover {
+  background: #0051d6;
+}
+
+.bus-card {
+  background: white;
+  padding: 18px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bus-info { flex: 1; }
+.bus-meta { text-align: right; min-width: 180px; }
+
+.harga {
+  font-size: 18px;
+  color: #0040c4;
+  font-weight: 800;
+}
+
+.btn-select {
+  padding: 10px 14px;
+  background: #00a2ff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.btn-select:hover {
+  background: #007acc;
+}
+
+/* kursi 2-2 */
+.grid-seat {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.seat {
+  background: #f1f5f9;
+  padding: 12px;
+  text-align: center;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform .12s ease, background .12s;
+  user-select: none;
+}
+.seat:hover { transform: scale(1.05); }
+.seat.selected { background: #0066ff; color: white; transform: scale(1.08); }
+.seat.taken { background: #ff4d4d; color: white; cursor: not-allowed; opacity:0.85; transform:none; }
+
+.center { width:90%; margin:auto; }
